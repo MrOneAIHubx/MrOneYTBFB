@@ -1,0 +1,6 @@
+{
+    "version":  "1.0.8",
+    "url":  "https://github.com/MrOneAIHubx/MrOneYTBFB/releases/download/v1.0.8/MrOneYTBFB_Setup_1.0.8.exe",
+    "notes":  "- Tự bỏ video nguồn dài quá 12 tiếng (YouTube không nhận), mốc đó tự chọn video khác. Trước đây render và tải lên cả chục GB rồi bị YouTube gỡ.\n- Kênh bị YouTube đình chỉ thì tool dừng riêng kênh đó: không quét, đặt tên, vẽ ảnh, render hay tải lên nữa, và báo rõ kênh nào. Cứ 6 giờ kiểm tra lại, YouTube mở lại thì kênh tự chạy tiếp.\n- File vừa xuất đang bị chương trình khác giữ (thường là diệt virus) thì tool chờ tới 10 phút rồi làm tiếp, không render lại từ đầu.\n- Nhật ký hết các dòng lỗi 10053 khi cửa sổ đóng hoặc tải lại.",
+    "sha256":  "087230acff31d7212655e756b0d8051a1901b32e9cb1f7917c5b98b3e7865c49"
+}
